@@ -105,10 +105,10 @@ The everyday mailbox comes with folders, threads, search, contacts, templates, s
 Current public-site captures are included below. They show the product presentation and published prices, not private customer correspondence or production administration.
 
 <table>
-<tr><td colspan="2" align="center"><img src="assets/screenshots/landing.jpg" alt="Masting public homepage"/><br/><sub>Corporate email, team supervision and approved-network access</sub></td></tr>
+<tr><td colspan="2" align="center"><img src="assets/screenshots/landing.jpg" alt="Masting business email and an agent mailbox preview"/><br/><sub>Masting business email and an agent mailbox preview</sub></td></tr>
 <tr>
-<td width="50%" align="center"><img src="assets/screenshots/pricing.jpg" alt="Masting public pricing: $999 company plan and $399 three-domain combo"/><br/><sub>Published pricing — captured October 30, 2026</sub></td>
-<td width="50%" align="center"><img src="assets/screenshots/features.jpg" alt="Masting public product overview"/><br/><sub>Mailboxes, company workspace and managed operations</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/pricing.jpg" alt="Masting demo mailbox with folders, messages and an open email"/><br/><sub>Masting demo mailbox with folders, messages and an open email</sub></td>
+<td width="50%" align="center"><img src="assets/screenshots/features.jpg" alt="Agent mailboxes and company management tools"/><br/><sub>Agent mailboxes and company management tools</sub></td>
 </tr>
 </table>
 
